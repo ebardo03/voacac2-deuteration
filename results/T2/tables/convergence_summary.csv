@@ -1,0 +1,6 @@
+setting,final,1st step (worst / mean %),2nd step (worst / mean %),other
+r_dipole,8 Å,8 → 10: 2.70 / 0.52,10 → 12.5: 0.72 / 0.22,all 81: 8 Å within 3.6 % of largest cutoff (5 Å: 10.0 %)
+r_bath,25 Å,20 → 25: 4.53 / 1.18,25 → 32: 1.39 / 0.43,at r_dipole 8 Å
+time points,301,301 → 501: 0.16 / 0.05,501 → 801: 0.10 / 0.04,
+CCE order,2,"pure compositions: -5.8 to -4.5 % (CCE-3 vs 2, 4–6.3 Å)",— (CCE-4 out of reach),"sparse ¹H (98 % methyl): -14.7 % at 5 Å (clean), ≈ -23 % at 6.3 Å (rough) → upper bounds"
+L1 threshold,0.01,0.001 → 0.01: 3000 G max 0.00 %,1000 G all-D 8 vs 10 Å: max nan %,
